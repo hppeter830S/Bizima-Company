@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits - BIZIMA COMPANY</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+            <a href="index.html"><img src="images/bizimaCompanyLogo1.png" width="50" height="50" alt="BIZIMA COMPANY Logo" class="logo"></a>
+            <a href="index.html" class="logo">BIZIMA COMPANY</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Nos Produits</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Notre Catalogue de Matériel</h2>
+            <p style="text-align: center; margin-bottom: 3rem;">Découvrez notre sélection complète de fils, outils et accessoires pour tous vos besoins en couture.</p>
+            
+            <div class="product-grid" id="gallery">
+                <!-- JavaScript will populate this or we can hardcode as requested -->
+                <!-- Hardcoding paths as requested: images/bizimaCompanyImg1.JPEG to 32 -->
+		  <script>
+					const products = [
+    {
+        image: "images/bizimaCompanyImg4.JPEG",
+        title: "Fil à coudre 228",
+        description: "Fil de couture résistant et durable."
+    },
+    {
+        image: "images/bizimaCompanyImg5.JPEG",
+        title: "Assortiment de fils",
+        description: "Différentes couleurs pour tous vos projets."
+    },
+    {
+        image: "images/bizimaCompanyImg6.JPEG",
+        title: "Fil à coudre 063",
+        description: "Fil de qualité supérieure."
+    },
+    {
+        image: "images/bizimaCompanyImg7.JPEG",
+        title: "Fil à coudre 042",
+        description: "Idéal pour la confection et les retouches."
+    },
+    {
+        image: "images/bizimaCompanyImg8.JPEG",
+        title: "Fil à coudre 385",
+        description: "Fil solide pour usage professionnel."
+    },
+    {
+        image: "images/bizimaCompanyImg9.JPEG",
+        title: "Fil à coudre 424",
+        description: "Disponible en plusieurs coloris."
+    },
+    {
+        image: "images/bizimaCompanyImg10.JPEG",
+        title: "Bobines de fil colorées",
+        description: "Collection de fils multicolores."
+    },
+    {
+        image: "images/bizimaCompanyImg11.JPEG",
+        title: "Fil noir",
+        description: "Bobines de fil noir pour usage quotidien."
+    },
+    {
+        image: "images/bizimaCompanyImg12.JPEG",
+        title: "Fil marron",
+        description: "Fil adapté aux tissus foncés."
+    },
+    {
+        image: "images/bizimaCompanyImg13.JPEG",
+        title: "Boutons métalliques",
+        description: "Accessoires de couture de qualité."
+    },
+    {
+        image: "images/bizimaCompanyImg14.JPEG",
+        title: "Élastiques de couture",
+        description: "Pour vêtements et créations textiles."
+    },
+    {
+        image: "images/bizimaCompanyImg15.JPEG",
+        title: "Bobines blanches",
+        description: "Fil blanc pour tous types de tissus."
+    },
+    {
+        image: "images/bizimaCompanyImg16.JPEG",
+        title: "Fermetures éclair",
+        description: "Différentes tailles et couleurs."
+    },
+    {
+        image: "images/bizimaCompanyImg17.JPEG",
+        title: "Grand stock de fils",
+        description: "Large choix de couleurs disponibles."
+    },
+    {
+        image: "images/bizimaCompanyImg18.JPEG",
+        title: "Œillets métalliques",
+        description: "Accessoires pour confection et décoration."
+    },
+    {
+        image: "images/bizimaCompanyImg19.JPEG",
+        title: "Tissus décoratifs",
+        description: "Motifs variés pour créations originales."
+    },
+    {
+        image: "images/bizimaCompanyImg20.JPEG",
+        title: "Boutons assortis",
+        description: "Grand choix de modèles et couleurs."
+    },
+    {
+        image: "images/bizimaCompanyImg21.JPEG",
+        title: "Tissus colorés",
+        description: "Collection de tissus de qualité."
+    },
+    {
+        image: "images/bizimaCompanyImg22.JPEG",
+        title: "Étiquettes textiles",
+        description: "Accessoires pour finition professionnelle."
+    },
+    {
+        image: "images/bizimaCompanyImg23.JPEG",
+        title: "Rembourrage textile",
+        description: "Matériel pour confection et artisanat."
+    },
+    {
+        image: "images/bizimaCompanyImg24.JPEG",
+        title: "Machine à coudre",
+        description: "Machine robuste pour usage professionnel."
+    },
+    {
+        image: "images/bizimaCompanyImg25.JPEG",
+        title: "Accessoires métalliques",
+        description: "Petites fournitures pour couture."
+    },
+    {
+        image: "images/bizimaCompanyImg26.JPEG",
+        title: "Outils de couture",
+        description: "Matériel essentiel pour les couturiers."
+    },
+    {
+        image: "images/bizimaCompanyImg27.JPEG",
+        title: "Rivets métalliques",
+        description: "Accessoires pour vêtements et sacs."
+    },
+    {
+        image: "images/bizimaCompanyImg28.JPEG",
+        title: "Rouleau textile",
+        description: "Matériau de qualité pour confection."
+    },
+    {
+        image: "images/bizimaCompanyImg29.JPEG",
+        title: "Table de machine à coudre",
+        description: "Équipement professionnel."
+    },
+    {
+        image: "images/bizimaCompanyImg30.JPEG",
+        title: "Pièces de machine",
+        description: "Composants et accessoires techniques."
+    },
+    {
+        image: "images/bizimaCompanyImg31.JPEG",
+        title: "Fournitures de couture",
+        description: "Articles pour usage professionnel."
+    },
+    {
+        image: "images/bizimaCompanyImg32.JPEG",
+        title: "Cordons et lacets",
+        description: "Disponibles en plusieurs couleurs."
+    },
+    {
+        image: "images/bizimaCompanyImg33.JPEG",
+        title: "Textiles et doublures",
+        description: "Matériaux pour confection et couture."
+    },
+    {
+        image: "images/bizimaCompanyImg34.JPEG",
+        title: "Accessoires divers",
+        description: "Produits complémentaires pour la couture."
+    }
+];
+
+					const gallery = document.getElementById('gallery');
+
+					products.forEach(product => {
+							const card = document.createElement('div');
+							card.className = 'product-card';
+
+							card.innerHTML = `
+									<img src="${product.image}" alt="${product.title}">
+									<div class="product-info">
+											<h3>${product.title}</h3>
+											<p>${product.description}</p>
+									</div>
+							`;
+
+							gallery.appendChild(card);
+					});
+			 </script>
+        </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>BIZIMA COMPANY</h4>
+                <p>Votre expert en matériel de couture.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Tél: +257 68 467 792</p>
+                <p>Tél: +257 61 463 829</p>
+                <p>Email: contact@bizimacompany.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Liens Rapides</h4>
+                <ul style="list-style: none;">
+                    <li><a href="index.html" style="color: white; text-decoration: none;">Accueil</a></li>
+                    <li><a href="produits.html" style="color: white; text-decoration: none;">Produits</a></li>
+                    <li><a href="contact.html" style="color: white; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 BIZIMA COMPANY. Tous droits réservés.</p>
+            <p>Crédit dirigé vers <a href="https://hppeter.vercel.app" target="_blank" style="color: blue; text-decoration: none;">HP PETER TECH STUDIO</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
